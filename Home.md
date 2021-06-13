@@ -130,7 +130,7 @@ Welcome to the boot wiki!
         </ seção >
 
         < rodapé >
-            < p > Desenvolvido por Rafael Galleani </ p >
+            < p > Desenvolvido por  </ p >
         </ rodapé >            
     </ body >
 
